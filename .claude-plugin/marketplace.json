@@ -1,0 +1,19 @@
+{
+  "name": "eval-hill-climbing",
+  "owner": {
+    "name": "MatteoSchifano"
+  },
+  "metadata": {
+    "description": "Build trustworthy evals and hill-climb them without fooling yourself.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "eval-hill-climbing",
+      "description": "Build a trustworthy eval and hill-climb its score (prompt, model, cost, latency) without making real-world results worse.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/eval-hill-climbing"]
+    }
+  ]
+}
